@@ -1,0 +1,27 @@
+# enzimOS Icon Theme
+
+`enzim` is the Linux icon theme for enzimOS. It provides scalable icons for
+applications, folders, devices, file types, status indicators and emblems. The
+theme inherits from Adwaita and hicolor for icons outside its collection.
+
+## Install
+
+From the repository root, copy the `enzim` directory to your user icon directory:
+
+```sh
+icons_dir="${XDG_DATA_HOME:-$HOME/.local/share}/icons"
+mkdir -p "$icons_dir"
+cp -a enzim "$icons_dir/"
+```
+
+Select **enzimOS** in your desktop's icon theme settings. On GNOME, you can also
+select it with `gsettings set org.gnome.desktop.interface icon-theme enzim`.
+System packages can install the same directory at `/usr/share/icons/enzim`.
+Preserve the relative symlinks when copying or packaging the theme.
+
+## License
+
+The original artwork is [MIT licensed](LICENSE). Some SVGs contain glyph
+outlines from [Archivo](https://github.com/Omnibus-Type/Archivo), copyright
+2020 The Archivo Project Authors, under the
+[SIL Open Font License 1.1](licenses/Archivo-OFL.txt).
