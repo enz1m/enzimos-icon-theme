@@ -16,7 +16,7 @@
 
   <!-- landscape keyline; window 92 x 72 (18..110 x 28..100); title strip 12 px, buttons on the right; screen inset 6 -->
   <g filter="url(#enz-terminal-drop)">
-    <rect x="18" y="28" width="92" height="72" rx="9" fill="#535F70" stroke="#8491A4" stroke-width="4"/>
+    <rect x="18" y="28" width="92" height="72" rx="9" fill="#3A404B"/>
   </g>
   <rect x="24" y="40" width="80" height="54" rx="4" fill="#1F2329"/>
   <g fill="#B9C3D3">

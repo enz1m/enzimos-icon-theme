@@ -18,7 +18,7 @@
        round keys r 7 on 17 / 16 px steps (columns 38 55 72 89, rows 66 82 98); one light key; orange operator column
        carries the only signs (times / minus / plus, 3 px bars) so it stays calm at small sizes -->
   <g filter="url(#enz-calculator-drop)">
-    <rect x="24" y="18" width="80" height="92" rx="12" fill="#454E5C" stroke="#8491A4" stroke-width="4"/>
+    <rect x="24" y="18" width="80" height="92" rx="12" fill="#2F3238"/>
   </g>
   <rect x="62" y="25" width="34" height="7" rx="2" fill="#4A3B30"/>
   <rect x="32" y="37" width="64" height="18" rx="4" fill="#C9D3C3"/>
