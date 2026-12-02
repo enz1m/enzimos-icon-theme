@@ -20,8 +20,7 @@
     </clipPath>
   </defs>
 
-  <!-- square keyline; notes 76 x 76; back note turns -8 deg about (64 62); top note at (24 22);
-       corner lifted on the 45 deg line (100 74)-(76 98); whole drawing nudged (1 2) to centre its mass -->
+  <!-- The offset centers the combined weight of the sheets. -->
   <g transform="translate(1 2)">
     <g filter="url(#enz-notes-drop)">
       <rect x="26" y="24" width="76" height="76" rx="9" fill="#EDAA16" transform="rotate(-8 64 62)"/>

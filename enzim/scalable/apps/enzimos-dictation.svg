@@ -15,9 +15,7 @@
 
   </defs>
 
-  <!-- portrait keyline; handheld microphone scaled 1.08 and turned 35 deg about (64 64), nudged (-1 0) to centre its mass: mesh head circle r 33 (Slate, Iron
-       holes on a 9 px grid), charcoal handle 34 wide with round ends, aqua collar (identity) where they meet;
-       two overlapping shapes, nothing sticks out -->
+  <!-- Offset the rotated microphone to center its visual weight. -->
   <g transform="translate(-1 0) rotate(35 64 64) translate(64 64) scale(1.08) translate(-64 -64)">
     <g filter="url(#enz-dictation-drop)">
       <rect x="47.0" y="64" width="34" height="56" rx="17.0" fill="#2F3238"/>

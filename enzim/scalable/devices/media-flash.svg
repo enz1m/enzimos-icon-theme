@@ -13,7 +13,6 @@
       </feMerge>
     </filter>
   </defs>
-  <!-- portrait keyline; card 62 x 96 (33..95 x 16..112) with the cut corner; gold contacts at the top, white label -->
   <g filter="url(#enz-media-flash-drop)">
     <path d="M42 16 H78 L95 33 V103 A9 9 0 0 1 86 112 H42 A9 9 0 0 1 33 103 V25 A9 9 0 0 1 42 16 Z" fill="#2F3238"/>
   </g>

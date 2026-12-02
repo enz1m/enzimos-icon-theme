@@ -13,7 +13,6 @@
       </feMerge>
     </filter>
   </defs>
-  <!-- landscape keyline; blue stick 78 x 60 (14..92 x 34..94) and plug 22 x 32 on the right; white label, lanyard slot -->
   <g filter="url(#enz-drive-removable-media-drop)">
     <rect x="88" y="48" width="26" height="32" rx="3" fill="#E6ECF4"/>
     <rect x="14" y="34" width="78" height="60" rx="9" fill="#2F6FEA"/>

@@ -13,8 +13,7 @@
       </feMerge>
     </filter>
   </defs>
-  <!-- emblem: drawn to be shown at 12-24 px over a corner of a file or folder icon; ink disc r 46 with a white
-       ring of 6 so it separates from any art below, and a bold bent arrow (stroke 14, round) pointing right -->
+  <!-- The white ring separates the emblem from underlying artwork at 12–24 px. -->
   <g filter="url(#enz-emblem-symbolic-link-drop)">
     <circle cx="64" cy="64" r="46" fill="#FFFFFF"/>
     <circle cx="64" cy="64" r="40" fill="#2B3140"/>

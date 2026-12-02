@@ -13,7 +13,6 @@
       </feMerge>
     </filter>
   </defs>
-  <!-- portrait keyline; slate body 72 x 98 (28..100 x 15..113); platter r 27 on (64 50); arm from the pivot (84 92) to the head -->
   <g filter="url(#enz-drive-harddisk-drop)">
     <rect x="28" y="15" width="72" height="98" rx="9" fill="#8E96A3"/>
   </g>

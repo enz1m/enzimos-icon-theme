@@ -13,7 +13,6 @@
       </feMerge>
     </filter>
   </defs>
-  <!-- square keyline; ink band (arc r 38 on (64 66), 10 px), coral ear cups 28 x 46 with dark cushions -->
   <path d="M26 72 V66 A38 38 0 0 1 102 66 V72" fill="none" stroke="#2B3140" stroke-width="10" stroke-linecap="round"/>
   <g filter="url(#enz-audio-headphones-drop)">
     <rect x="16" y="62" width="28" height="46" rx="11" fill="#FF6A3D"/>

@@ -16,7 +16,6 @@
       <path d="M64 19 A45 45 0 1 1 63.99 19 Z M64 48 A16 16 0 1 0 64.01 48 Z" clip-rule="evenodd"/>
     </clipPath>
   </defs>
-  <!-- circle keyline; disc r 45 with a see-through hole r 7; flat pastel sheen wedges; clear hub ring r 16 -->
   <g filter="url(#enz-drive-optical-drop)">
     <path d="M64 19 A45 45 0 1 1 63.99 19 Z M64 57 A7 7 0 1 0 64.01 57 Z" fill="#E6ECF4" fill-rule="evenodd"/>
   </g>
