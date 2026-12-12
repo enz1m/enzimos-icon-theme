@@ -4,6 +4,11 @@
 applications, folders, devices, file types, status indicators and emblems. The
 theme inherits from Adwaita and hicolor for icons outside its collection.
 
+<p align="center">
+  <a href="docs/screenshots/icons.png"><img src="docs/screenshots/icons.png" width="800" alt="A sample of the theme: twenty application icons, folders and devices, and file type icons such as PDF, JSON, ZIP and Markdown"></a>
+  <br><sub>Applications, places and devices, and file types</sub>
+</p>
+
 ## Install
 
 From the repository root, copy the `enzim` directory to your user icon directory:
