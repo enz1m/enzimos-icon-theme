@@ -24,6 +24,10 @@ select it with `gsettings set org.gnome.desktop.interface icon-theme enzim`.
 System packages can install the same directory at `/usr/share/icons/enzim`.
 Preserve the relative symlinks when copying or packaging the theme.
 
+## Community
+
+Questions, ideas or something to show? Join the [enzimOS forum](https://forum.enzim.dev).
+
 ## License
 
 The original artwork is [MIT licensed](LICENSE). Some SVGs contain glyph
